@@ -1,0 +1,21 @@
+{
+  "name": "جدولستان — جدول شرح در متن فارسی",
+  "short_name": "جدولستان",
+  "description": "بازی جدول شرح در متن فارسی با مراحل بی‌نهایت و حالت کاملاً آفلاین",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F5EF",
+  "theme_color": "#F8F5EF",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23C88A1E'/%3E%3Crect x='72' y='72' width='368' height='368' rx='56' fill='%23FDFBF7'/%3E%3Cpath d='M72 195h368M72 317h368M195 72v368M317 72v368' stroke='%23C8C0B4' stroke-width='10'/%3E%3Crect x='72' y='72' width='123' height='123' rx='22' fill='%23E5ECEF'/%3E%3Crect x='317' y='317' width='123' height='123' rx='22' fill='%23DCECE2'/%3E%3Ccircle cx='256' cy='256' r='34' fill='%23C88A1E'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
